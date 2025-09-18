@@ -5,13 +5,28 @@ authors = []
 telemetry = true
 cache_dir = '.\.cache'
 requirements = []
-[contracts.production-monitor]
-path = 'contracts/production-monitor.clar'
+[contracts.energy-output-monitoring]
+path = 'contracts/energy-output-monitoring.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.production-loss-claims]
+path = 'contracts/production-loss-claims.clar'
 clarity_version = 3
 epoch = 'latest'
 
+[contracts.production-monitor]
+path = 'contracts/production-monitor.clar'
+clarity_version = 3
+epoch = '3.2'
+
 [contracts.weather-energy-oracle]
 path = 'contracts/weather-energy-oracle.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.weather-impact-assessment]
+path = 'contracts/weather-impact-assessment.clar'
 clarity_version = 3
 epoch = '3.2'
 [repl.analysis]
